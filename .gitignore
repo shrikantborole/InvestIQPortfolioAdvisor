@@ -68,3 +68,9 @@ temp/
 *.sqlite
 *.sqlite3
 *.db
+
+data/uploads/*
+!data/uploads/.gitkeep
+
+reports/*
+!reports/.gitkeep

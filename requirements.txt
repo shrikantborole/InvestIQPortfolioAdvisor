@@ -1,0 +1,16 @@
+fastapi
+Flask
+uvicorn[standard]
+python-multipart
+
+pandas
+openpyxl
+
+python-dotenv
+pydantic
+
+langgraph
+langchain
+langchain-groq
+
+yfinance
